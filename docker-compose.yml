@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:18
+    container_name: Homework_29
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata_old:/var/lib/postgresql   # ← изменено здесь
+
+volumes:
+  pgdata_old:
+    external: true
+    name: 62d8e730198663b20894abb4399a449bf46da5d355adf5ca70eda4cb86e3277a

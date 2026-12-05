@@ -3,6 +3,8 @@ from django.db import models
 
 class Location(models.Model):
     name = models.CharField(max_length=150)
+    lat = models.FloatField(default=52.456734)
+    lng = models.FloatField(default=49.235543)
 
     class Meta:
         verbose_name = "Адрес"
